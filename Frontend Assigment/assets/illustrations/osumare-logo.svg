@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="64" viewBox="0 0 172 64" fill="none" role="img" aria-label="Osumare logo">
+  <g transform="translate(8, 6)">
+    <path d="M26 4C37.5 4 47 12.6 48 24H37.5C36.6 18.2 31.8 14 26 14C20.2 14 15.4 18.2 14.5 24H4C5 12.6 14.5 4 26 4Z" fill="#0078FF"/>
+    <path d="M48 26C48 37.6 38.5 47 26.8 47.9V37.4C32.7 36.6 37.3 31.8 37.9 26H48Z" fill="#23B26D"/>
+    <path d="M25.2 47.9C13.5 47 4 37.6 4 26H14.1C14.7 31.8 19.3 36.6 25.2 37.4V47.9Z" fill="#F59E0B"/>
+    <circle cx="26" cy="26" r="8" fill="#000C1A"/>
+    <circle cx="26" cy="26" r="4" fill="#FFFFFF"/>
+  </g>
+  <text x="66" y="33" font-family="Montserrat, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0.06em" fill="#000C1A">OSUMARE</text>
+  <text x="66" y="45" font-family="Open Sans, Arial, sans-serif" font-size="6.4" font-weight="600" fill="#4D4D4D">Converge, Collaborate &amp; Change...</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400" fill="none" role="img" aria-label="Magnifying glass inspecting a modern property">
+  <!-- Dashed backdrop cloud -->
+  <rect x="52" y="48" width="380" height="292" rx="146" fill="#F4F9FF" stroke="#CFE4FF" stroke-width="2" stroke-dasharray="7 7"/>
+
+  <!-- House -->
+  <rect x="134" y="160" width="232" height="176" rx="4" fill="#FFFFFF" stroke="#263238" stroke-width="3"/>
+  <path d="M112 164L250 76L388 164H112Z" fill="#409AFF" stroke="#263238" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M138 164L250 92L362 164H138Z" fill="#80BBFF"/>
+
+  <!-- Garage & door -->
+  <rect x="234" y="216" width="108" height="120" rx="2" fill="#80BBFF" stroke="#263238" stroke-width="2.5"/>
+  <line x1="234" y1="248" x2="342" y2="248" stroke="#263238" stroke-width="2"/>
+  <line x1="234" y1="280" x2="342" y2="280" stroke="#263238" stroke-width="2"/>
+  <line x1="234" y1="312" x2="342" y2="312" stroke="#263238" stroke-width="2"/>
+
+  <rect x="160" y="232" width="46" height="104" rx="2" fill="#263238"/>
+  <rect x="168" y="244" width="30" height="40" rx="2" fill="#409AFF"/>
+
+  <!-- Magnifying glass inspecting window -->
+  <circle cx="206" cy="186" r="56" fill="#EBF4FF" fill-opacity="0.72" stroke="#0078FF" stroke-width="10"/>
+  <circle cx="206" cy="186" r="46" stroke="#263238" stroke-width="2"/>
+  <!-- Window inside lens -->
+  <rect x="184" y="164" width="44" height="44" rx="3" fill="#FFFFFF" stroke="#263238" stroke-width="2.5"/>
+  <line x1="206" y1="164" x2="206" y2="208" stroke="#263238" stroke-width="2"/>
+  <line x1="184" y1="186" x2="228" y2="186" stroke="#263238" stroke-width="2"/>
+  <!-- Handle -->
+  <path d="M248 228L298 278" stroke="#263238" stroke-width="16" stroke-linecap="round"/>
+  <path d="M248 228L298 278" stroke="#0078FF" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Ground line -->
+  <line x1="76" y1="336" x2="424" y2="336" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="508" height="342" viewBox="0 0 508 342" fill="none" role="img" aria-label="Digital mastery growth arrow illustration">
+  <!-- Background decorative gears and faint arrows -->
+  <circle cx="148" cy="116" r="38" fill="#F0F6FF" stroke="#CFE4FF" stroke-width="2"/>
+  <circle cx="148" cy="116" r="14" fill="#FFFFFF" stroke="#CFE4FF" stroke-width="2"/>
+  <circle cx="238" cy="84" r="24" fill="#F0F6FF" stroke="#CFE4FF" stroke-width="2"/>
+  <path d="M350 96L378 68M378 68H358M378 68V88" stroke="#CFE4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 192L116 174M116 174H102M116 174V188" stroke="#CFE4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Checkmark speech bubble -->
+  <rect x="292" y="42" width="64" height="44" rx="10" fill="#FFFFFF" stroke="#263238" stroke-width="2.5"/>
+  <path d="M312 64L320 72L338 54" stroke="#0078FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Potted plant on left -->
+  <path d="M74 268H106L100 308H80L74 268Z" fill="#409AFF" stroke="#263238" stroke-width="2.5"/>
+  <path d="M90 268C90 245 72 232 62 238C56 242 66 262 90 268Z" fill="#80BBFF" stroke="#263238" stroke-width="2"/>
+  <path d="M90 268C90 242 108 228 118 234C124 238 114 260 90 268Z" fill="#409AFF" stroke="#263238" stroke-width="2"/>
+
+  <!-- Large curved upward blue arrow -->
+  <path d="M134 294C214 282 288 228 364 114" stroke="#409AFF" stroke-width="26" stroke-linecap="round"/>
+  <path d="M134 294C214 282 288 228 364 114" stroke="#80BBFF" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+  <path d="M326 116L378 88L376 146L326 116Z" fill="#0078FF" stroke="#263238" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Person pushing the arrow -->
+  <!-- Legs -->
+  <path d="M214 242L190 308" stroke="#263238" stroke-width="12" stroke-linecap="round"/>
+  <path d="M234 242L254 308" stroke="#263238" stroke-width="12" stroke-linecap="round"/>
+  <!-- Torso -->
+  <path d="M206 184L248 190L240 244H208L206 184Z" fill="#0078FF" stroke="#263238" stroke-width="2.5"/>
+  <!-- Arms reaching arrow -->
+  <path d="M242 194L282 178" stroke="#263238" stroke-width="9" stroke-linecap="round"/>
+  <!-- Head -->
+  <circle cx="228" cy="158" r="18" fill="#F7C9AA" stroke="#263238" stroke-width="2.5"/>
+  <path d="M212 154C214 139 238 136 245 150C236 146 220 148 212 154Z" fill="#263238"/>
+
+  <!-- Baseline -->
+  <line x1="54" y1="308" x2="454" y2="308" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+</svg>

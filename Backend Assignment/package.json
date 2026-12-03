@@ -1,0 +1,22 @@
+{
+  "name": "task-manager-api",
+  "version": "1.0.0",
+  "description": "In-memory RESTful Task Management API built with Express.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:auth": "node -e \"process.env.ENABLE_AUTH='true'; require('./src/server.js')\"",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/tasks.test.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "tasks",
+    "crud"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

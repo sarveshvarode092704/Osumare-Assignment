@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="540" viewBox="0 0 540 540" fill="none" role="img" aria-label="Expert standing beside a whiteboard reading We Are Expert">
+  <!-- Wall clock -->
+  <circle cx="148" cy="110" r="32" fill="#FFFFFF" stroke="#263238" stroke-width="2.5"/>
+  <path d="M148 92V110L160 118" stroke="#0078FF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Whiteboard stand -->
+  <line x1="252" y1="305" x2="224" y2="442" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+  <line x1="428" y1="305" x2="456" y2="442" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+  <rect x="206" y="130" width="268" height="182" rx="10" fill="#409AFF" stroke="#263238" stroke-width="3"/>
+  <rect x="218" y="142" width="244" height="158" rx="6" fill="#0078FF"/>
+  <!-- Whiteboard doodles -->
+  <path d="M236 172H292M236 186H272" stroke="#80BBFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="428" cy="176" r="14" stroke="#80BBFF" stroke-width="2.5"/>
+  <path d="M242 268L278 248L310 260L356 232" stroke="#B2D6FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Whiteboard Text -->
+  <text x="340" y="216" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">We Are Expert</text>
+
+  <!-- Potted plant on right -->
+  <path d="M446 392H486L478 442H454L446 392Z" fill="#80BBFF" stroke="#263238" stroke-width="2.5"/>
+  <path d="M466 392C466 364 446 346 436 354C430 360 442 384 466 392Z" fill="#409AFF" stroke="#263238" stroke-width="2"/>
+  <path d="M466 392C466 356 488 338 498 346C504 352 490 382 466 392Z" fill="#0078FF" stroke="#263238" stroke-width="2"/>
+
+  <!-- Presenter in grey suit -->
+  <path d="M138 320L128 442" stroke="#263238" stroke-width="14" stroke-linecap="round"/>
+  <path d="M162 320L174 442" stroke="#263238" stroke-width="14" stroke-linecap="round"/>
+  <rect x="122" y="220" width="56" height="106" rx="14" fill="#64748B" stroke="#263238" stroke-width="2.5"/>
+  <path d="M144 220L150 256L156 220" fill="#FFFFFF"/>
+  <path d="M148 228L150 264L152 228" stroke="#0078FF" stroke-width="3"/>
+  <!-- Arm pointing to board -->
+  <path d="M174 236L224 214" stroke="#64748B" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="228" cy="212" r="5" fill="#F7C9AA"/>
+  <!-- Head -->
+  <circle cx="150" cy="190" r="20" fill="#F7C9AA" stroke="#263238" stroke-width="2.5"/>
+  <path d="M131 186C134 166 164 164 170 184C160 176 140 178 131 186Z" fill="#0078FF"/>
+
+  <!-- Floor line -->
+  <line x1="60" y1="442" x2="500" y2="442" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+</svg>
